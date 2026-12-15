@@ -7,7 +7,7 @@
  * Requires PHP: 7.4
  * Author: Евгений Федь
  * Author URI: https://github.com/zhekasystema
- * Plugin URI: https://github.com/zhekasystema/lean-redirects
+ * Plugin URI: https://github.com/zhekasystema/wp-lean-redirects
  * License: GPL-2.0-or-later
  * Text Domain: lean-redirects
  * Update URI: false

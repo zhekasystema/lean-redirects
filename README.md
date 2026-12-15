@@ -39,7 +39,7 @@
 
 ### Установка
 
-1. Скачайте zip из [Releases](https://github.com/zhekasystema/lean-redirects/releases) и установите через «Плагины → Добавить новый → Загрузить», или скопируйте папку `lean-redirects` в `wp-content/plugins/`.
+1. Скачайте zip из [Releases](https://github.com/zhekasystema/wp-lean-redirects/releases) и установите через «Плагины → Добавить новый → Загрузить», или скопируйте папку `lean-redirects` в `wp-content/plugins/`.
 2. Активируйте плагин и откройте «Инструменты → Переадресации».
 
 ### Важно
@@ -73,7 +73,7 @@ Own tables `{prefix}lean_redirects` and `{prefix}lean_redirects_404`; a single p
 
 ### Installation
 
-Download the zip from [Releases](https://github.com/zhekasystema/lean-redirects/releases) and upload it in Plugins → Add New, or copy the `lean-redirects` folder to `wp-content/plugins/`, then activate.
+Download the zip from [Releases](https://github.com/zhekasystema/wp-lean-redirects/releases) and upload it in Plugins → Add New, or copy the `lean-redirects` folder to `wp-content/plugins/`, then activate.
 
 ### License
 
